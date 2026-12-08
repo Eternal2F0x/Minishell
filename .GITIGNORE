@@ -1,41 +1,11 @@
 # Fichiers objets et binaires compilés
 *.o
-*.a
-*.so
-*.out
 bin/
 build/
 obj/
 
-# Exécutables (adapte les noms à ton Makefile)
-main
-master
-drive
-tests/fs
-tests/test_fs
-
-# Fichiers de débogage / analyse
-*.dSYM/
-core
-core.*
-vgcore.*
-*.gcda
-*.gcno
-*.gcov
-callgrind.out.*
-
 # Fichiers temporaires
-*~
-*.swp
-*.swo
-.#*
 *.tmp
-*.log
-
-# Disquettes virtuelles générées par les tests
-*.img
-*.dsk
-*.flp
 
 # Archives de rendu
 *.tar.gz
@@ -44,7 +14,6 @@ callgrind.out.*
 .vscode/
 .idea/
 .cache/
-compile_commands.json
 
 # Exécutables
 myshell
