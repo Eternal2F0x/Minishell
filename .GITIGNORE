@@ -45,3 +45,6 @@ callgrind.out.*
 .idea/
 .cache/
 compile_commands.json
+
+# Exécutables
+myshell

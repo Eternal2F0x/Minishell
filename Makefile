@@ -1,3 +1,5 @@
+vpath %.c src
+
 SRC_C= StringVector.c
 OBJ=${SRC_C:.c=.o}
 CFLAGS= -g -std=c11 -Wall -Wextra -pedantic -D_XOPEN_SOURCE=700
@@ -12,4 +14,3 @@ myshell: $(OBJ) main.o
 
 clean:
 	@rm -f $(OBJ) main.o myshell *~
-
